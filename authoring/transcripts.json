@@ -1,0 +1,166 @@
+{
+  "note": "Authoring-only audio transcripts. Unlocked in the app only after submission.",
+  "transcripts": [
+    {
+      "id": "ascolto_1",
+      "title": "Traccia 1 — Due amici",
+      "lines": [
+        {
+          "speaker": "Paolo (M)",
+          "text": "Ciao Marta! Sabato mattina vado al mercato. Tu che programmi hai?"
+        },
+        {
+          "speaker": "Marta (F1)",
+          "text": "Ciao Paolo! Sabato lavoro. Vai al mercato da solo? Che cosa devi comprare?"
+        },
+        {
+          "speaker": "Paolo (M)",
+          "text": "No, vado con mia sorella. Dobbiamo comprare un chilo di mele e mezzo chilo di pomodori. Poi, alle dodici e mezza, mangiamo una pizza."
+        },
+        {
+          "speaker": "Marta (F1)",
+          "text": "Che bello! E nel pomeriggio andate al cinema insieme?"
+        },
+        {
+          "speaker": "Paolo (M)",
+          "text": "Io sì, ma mia sorella no. Deve studiare per un esame. Ci vediamo domenica!"
+        }
+      ]
+    },
+    {
+      "id": "ascolto_2",
+      "title": "Traccia 2 — Alla stazione",
+      "lines": [
+        {
+          "speaker": "Cliente (M)",
+          "text": "Buongiorno, vorrei un biglietto per Venezia, per favore."
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Buongiorno! Vuole partire oggi o domani?"
+        },
+        {
+          "speaker": "Cliente (M)",
+          "text": "Oggi, per favore."
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Solo andata o andata e ritorno?"
+        },
+        {
+          "speaker": "Cliente (M)",
+          "text": "Andata e ritorno, grazie. A che ora parte il prossimo treno?"
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Il prossimo treno parte alle dieci e venti."
+        },
+        {
+          "speaker": "Cliente (M)",
+          "text": "E a che ora arriva a Venezia?"
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Alle undici. Il treno parte dal binario quattro."
+        },
+        {
+          "speaker": "Cliente (M)",
+          "text": "Perfetto. Quanto costa il biglietto?"
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Dodici euro. Paga in contanti o con la carta?"
+        },
+        {
+          "speaker": "Cliente (M)",
+          "text": "Con la carta, grazie."
+        },
+        {
+          "speaker": "Biglietteria (F2)",
+          "text": "Ecco il biglietto. Buon viaggio!"
+        }
+      ]
+    },
+    {
+      "id": "ascolto_3",
+      "title": "Traccia 3 — Situazioni quotidiane",
+      "lines": [
+        {
+          "situation": 1,
+          "speaker": "Narratore",
+          "text": "Numero uno."
+        },
+        {
+          "situation": 1,
+          "speaker": "Voce F1",
+          "text": "Scusa, sai dov'è la biblioteca?"
+        },
+        {
+          "situation": 1,
+          "speaker": "Voce M",
+          "text": "Sì, è vicino alla mensa. Vai sempre dritto e poi gira a sinistra."
+        },
+        {
+          "situation": 2,
+          "speaker": "Narratore",
+          "text": "Numero due."
+        },
+        {
+          "situation": 2,
+          "speaker": "Voce M",
+          "text": "Buongiorno, vorrei un cappuccino e un cornetto."
+        },
+        {
+          "situation": 2,
+          "speaker": "Voce F2",
+          "text": "Certo! Il cappuccino costa un euro e cinquanta e il cornetto un euro."
+        },
+        {
+          "situation": 3,
+          "speaker": "Narratore",
+          "text": "Numero tre."
+        },
+        {
+          "situation": 3,
+          "speaker": "Voce F1",
+          "text": "Vuoi venire al cinema stasera?"
+        },
+        {
+          "situation": 3,
+          "speaker": "Voce M",
+          "text": "Mi dispiace, non posso. Domani ho un esame e devo studiare."
+        },
+        {
+          "situation": 4,
+          "speaker": "Narratore",
+          "text": "Numero quattro."
+        },
+        {
+          "situation": 4,
+          "speaker": "Voce F2",
+          "text": "Attenzione, studenti! Oggi la lezione di italiano è alle quindici, nell'aula dodici. La lezione non è alle quattordici."
+        },
+        {
+          "situation": 5,
+          "speaker": "Narratore",
+          "text": "Numero cinque."
+        },
+        {
+          "situation": 5,
+          "speaker": "Voce M",
+          "text": "Ciao, sono Luca. Ieri ho giocato a calcio con i miei amici. Oggi ho mal di schiena e resto a casa."
+        },
+        {
+          "situation": 6,
+          "speaker": "Narratore",
+          "text": "Numero sei."
+        },
+        {
+          "situation": 6,
+          "speaker": "Voce F1",
+          "text": "Cerco una camera singola a Padova, vicino all'università. Posso spendere quattrocento euro al mese. Ho bisogno della camera da gennaio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "italian-a1-mock-exam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "University of Padua (UniPD CLA) Italian A1 Bianco comprehensive practice exam (Volentieri! A1 aligned)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "test:unit": "node --test tests/scoring.test.mjs",
+    "test:e2e": "node tests/e2e.spec.mjs",
+    "test": "npm run build && npm run test:unit && npm run test:e2e",
+    "generate:audio": "node scripts/generate-audio.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.51.0",
+    "typescript": "^5.8.2"
+  }
+}

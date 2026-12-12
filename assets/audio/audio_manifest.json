@@ -1,0 +1,149 @@
+{
+  "provider": "ElevenLabs",
+  "model": "Eleven v4",
+  "language": "it",
+  "output_format": "MP3 44.1 kHz (128kbps)",
+  "voices": {
+    "M": {
+      "name": "Enea - Warm & Smooth Italian Narrator",
+      "id": "aQ9s2C5T9TIPvAFtHWuA"
+    },
+    "F1": {
+      "name": "Rossana - Warm Italian Conversational",
+      "id": "MuTiG4dbrEGYEy3XP4iP"
+    },
+    "F2": {
+      "name": "Ginevra - Rich, Cheerful and Grounded",
+      "id": "QITiGyM4owEZrBEf0QV8"
+    }
+  },
+  "tracks": [
+    {
+      "filename": "ascolto_1.mp3",
+      "description": "Prova 1 — Due amici (5 turns, M + F1)",
+      "bytes": 429880,
+      "duration_s": 25.809,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 133249,
+      "volumedetect": {
+        "mean_volume_db": -18.1,
+        "max_volume_db": -0.9
+      }
+    },
+    {
+      "filename": "ascolto_2.mp3",
+      "description": "Prova 2 — Alla stazione (12 turns, M + F2)",
+      "bytes": 521831,
+      "duration_s": 31.556,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 132293,
+      "volumedetect": {
+        "mean_volume_db": -19.2,
+        "max_volume_db": -0.2
+      }
+    },
+    {
+      "filename": "ascolto_3.mp3",
+      "description": "Prova 3 — Sei situazioni (situazione_01..06 concatenated with 1.8s silence gaps)",
+      "bytes": 996040,
+      "duration_s": 62.224,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 128059,
+      "gap_between_situations_s": 1.8,
+      "volumedetect": {
+        "mean_volume_db": -20.0,
+        "max_volume_db": -1.0
+      }
+    },
+    {
+      "filename": "situazione_01.mp3",
+      "description": "Situazione 1 (F2 narrator + F1 + M)",
+      "bytes": 155699,
+      "duration_s": 8.673,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 143623,
+      "volumedetect": {
+        "mean_volume_db": -19.2,
+        "max_volume_db": -1.7
+      }
+    },
+    {
+      "filename": "situazione_02.mp3",
+      "description": "Situazione 2 (F2 narrator + M + F2)",
+      "bytes": 172417,
+      "duration_s": 9.717,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 141943,
+      "volumedetect": {
+        "mean_volume_db": -19.0,
+        "max_volume_db": -0.4
+      }
+    },
+    {
+      "filename": "situazione_03.mp3",
+      "description": "Situazione 3 (F2 narrator + F1 + M)",
+      "bytes": 136473,
+      "duration_s": 7.471,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 146136,
+      "volumedetect": {
+        "mean_volume_db": -17.9,
+        "max_volume_db": -0.9
+      }
+    },
+    {
+      "filename": "situazione_04.mp3",
+      "description": "Situazione 4 (F2 narrator + F2 separate block)",
+      "bytes": 168656,
+      "duration_s": 9.482,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 142289,
+      "volumedetect": {
+        "mean_volume_db": -20.5,
+        "max_volume_db": -2.4
+      }
+    },
+    {
+      "filename": "situazione_05.mp3",
+      "description": "Situazione 5 (F2 narrator + M)",
+      "bytes": 153191,
+      "duration_s": 8.516,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 143910,
+      "volumedetect": {
+        "mean_volume_db": -18.1,
+        "max_volume_db": -0.6
+      }
+    },
+    {
+      "filename": "situazione_06.mp3",
+      "description": "Situazione 6 (F2 narrator + F1)",
+      "bytes": 166148,
+      "duration_s": 9.326,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "bit_rate_bps": 142529,
+      "volumedetect": {
+        "mean_volume_db": -18.6,
+        "max_volume_db": -2.6
+      }
+    }
+  ]
+}

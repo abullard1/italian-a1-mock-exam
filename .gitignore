@@ -1,0 +1,5 @@
+node_modules/
+dist/
+Italian_A1_Mock_Exam_Standalone.html
+test-screenshots/
+*.raw.mp3
